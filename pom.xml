@@ -132,7 +132,7 @@
             <dependency>
                 <groupId>com.github.javadev</groupId>
                 <artifactId>underscore</artifactId>
-                <version>1.87</version>
+                <version>1.81</version>
             </dependency>
 
             <!-- https://mvnrepository.com/artifact/org.jooq/joor-java-8 -->
